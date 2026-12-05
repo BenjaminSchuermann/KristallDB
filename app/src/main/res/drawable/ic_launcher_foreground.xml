@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- linker kleiner Kristall -->
+    <path android:fillColor="#FF7FD8E8" android:pathData="M30,80 L33,58 L39,50 L44,58 L44,80 Z" />
+    <path android:fillColor="#FF4FB3C9" android:pathData="M39,50 L44,58 L44,80 L39,80 Z" />
+    <!-- rechter kleiner Kristall -->
+    <path android:fillColor="#FFE0A6F2" android:pathData="M64,80 L64,60 L70,52 L76,60 L78,80 Z" />
+    <path android:fillColor="#FFB77AD6" android:pathData="M70,52 L76,60 L78,80 L70,80 Z" />
+    <!-- großer Kristall in der Mitte -->
+    <path android:fillColor="#FFC9B8FF" android:pathData="M44,82 L44,42 L54,26 L64,42 L64,82 Z" />
+    <path android:fillColor="#FF9C82F0" android:pathData="M54,26 L64,42 L64,82 L54,82 Z" />
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha="0.55" android:pathData="M47,44 L54,30 L52,44 L49,74 L47,74 Z" />
+    <!-- Sockel -->
+    <path android:fillColor="#FF5A4A8A" android:pathData="M26,80 L82,80 L80,86 L28,86 Z" />
+</vector>
